@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "nuxt-ts",
-    "build": "nuxt-ts generate",
+    "dev": "node init && nuxt-ts",
+    "build": "node init && nuxt-ts generate",
     "build1": "nuxt-ts build",
-    "start": "nuxt-ts start",
+    "start": "node init && nuxt-ts start",
     "generate": "nuxt-ts generate"
   },
   "dependencies": {
